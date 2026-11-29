@@ -53,3 +53,8 @@ section[id],
 h2[id] {
   scroll-margin-top: 135px;
 }
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
