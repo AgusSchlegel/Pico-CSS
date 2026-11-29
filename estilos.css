@@ -35,9 +35,6 @@ h2{
  strong {
     font-size: 0.8rem;
   }
-  body{
-  margin: 0.5rem;
-}
 }
 nav{
   position:sticky;
