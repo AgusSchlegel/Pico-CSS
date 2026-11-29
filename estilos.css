@@ -46,8 +46,6 @@ nav{
   z-index: 10;
   padding: 1rem;
   background-color: #13171F;
-  box-shadow: 0 0 0 20vmax #13171F;
-  clip-path: inset(0 -20vmax);
 }
 [id],
 section[id],
