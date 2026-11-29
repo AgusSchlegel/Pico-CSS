@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+    <link rel="stylesheet" href="estilos.css">
+    <title>TP3 Web</title>
+</head>
+
+<body>
+    <main class="container">
+        <header>
+            <h1>¡PARA AYER!</h1>
+        </header>
+        <nav>
+            <ul>
+                <li><strong>TP WEB#3 por Nahuel Ruiz y Agustin Schlegel</strong></li>
+            </ul>
+            <ul>
+                <li><a href="#Inicio" role="button" class="secondary">Inicio</a></li>
+                <li><a href="#Sobre el juego" role="button" class="secondary">Info</a></li>
+                <li><a href="#Creditos" role="button" class="secondary">Creditos</a></li>
+                <li><a href="#Juego" role="button">Jugar</a></li>
+            </ul>
+        </nav>
+        <section>
+            <h2 id="Inicio">Idea</h2>
+            <p>En un inicio nuestra aventura grafica se centro en la historia de un chico buscando su primer trabajo.</p>
+            <p>La historia contaba con diversos finales, los cuales se basaban en diferentes propuestas de trabajo y proyectos personales.</p>
+            <h3>Aventura Gráfica</h3>
+            <article>
+                <div id="contenedor-aventura" style="width: 100%; max-width: 800px; margin: 1.5rem auto;">
+                    <iframe id="frame-aventura" src="aventura/aventura.html" title="Aventura Gráfica" allow="autoplay" scrolling="no" style="display: block; width: 100%; aspect-ratio: 16 / 9; height: auto; border: 1px solid #444; border-radius: 8px; background: transparent;"></iframe>
+                </div>
+            </article>
+            <button type="button" id="btn-reiniciar-aventura" class="secondary">Pausar música</button>
+        </section>
+        <section>
+            <h2 id="Sobre el juego">Sobre el juego</h2>
+            <p>A raiz de la idea original, decidimos desarrollar un juego clicker.</p>
+            <p>El objetivo del juego es cumplir con 2 tareas que te dejo tu jefe para arreglar las problematicas de la empresa.</p>
+            <h2>Desarrollo</h2>
+            <p>El juego fue desarollado en base a 3 clases fundamentales:</p>
+            <li>Clase GameManager</li>
+            <li>Clase Jefe</li>
+            <li>Clase Tarea</li>
+            <br>
+            <p>La clase GameManager es la encargada de manejar el flujo del juego, controlar los minijuegos y las cinematicas.</p>
+            <p>La clase Jefe es la encargada de manejar la pantalla del jefe en cada minijuego.</p>
+            <p>La clase Tarea es la encargada de manejar cada minijuego.</p>
+            <h3 id="Juego">¡PARA AYER!</h3>
+            <article>
+                <div id="contenedor-juego" style="width: 100%; max-width: 800px; margin: 1.5rem auto;">
+                    <iframe id="frame-juego" src="Juego/juego.html" title="¡PARA AYER!" allow="autoplay" scrolling="no" style="display: block; width: 100%; aspect-ratio: 2 / 1; height: auto; border: 1px solid #444; border-radius: 8px; background: transparent;"></iframe>
+                </div>
+            </article>
+            <button type="button" id="btn-reiniciar-juego" class="secondary">Pausar música</button>
+        </section>
+        <footer>
+            <h4 id="Creditos">Créditos</h4>
+            <p>El juego fue desarrollado por Nahuel Ruiz y Agustin Schlegel.</p>
+            <p>Comision 3 de la materia Programacion para medios interactivos orientada a las tecnologias web.</p>
+            <p>Profesor: David Bedoian.</p>
+        </footer>
+    </main>
+    <script>
+        document.getElementById("btn-reiniciar-aventura").addEventListener("click", () => { const frame = document.getElementById("frame-aventura"); frame.src = frame.src; });
+        document.getElementById("btn-reiniciar-juego").addEventListener("click", () => { const frame = document.getElementById("frame-juego"); frame.src = frame.src; });
+    </script>
+</body>
+
+</html>

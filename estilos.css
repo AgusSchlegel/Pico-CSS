@@ -1,0 +1,55 @@
+[role="button"] {
+  background-color: #6E00FF !important;
+  border-color: #6E00FF !important;
+  color: #ffffff !important;
+}
+[role="button"].secondary {
+  background-color: #374155 !important;
+  border-color: #374155 !important;
+  color: #ffffff !important;
+}
+h3 {
+  background-color: #1C1436;
+  margin: 2rem 0 2rem 0;
+  padding: 1rem;
+  color: #ffffff;
+  
+}
+h4{
+  color: #00D2FF;
+}
+p,li{
+  color: #ffffff;
+  list-style: none !important;
+  list-style-type: none !important;
+}
+h2{
+  color: #6E00FF; 
+}
+#contenedor-juego,
+#frame-juego {
+  border: none !important;
+  box-shadow: none !important;
+}
+@media (max-width: 768px) {
+ strong {
+    font-size: 0.8rem;
+  }
+  body{
+  margin: 0.5rem;
+}
+}
+nav{
+  position:sticky;
+  inset:0;
+  margin: 1 rem;
+  padding: 1rem;
+  background-color: #13171F;
+  box-shadow: 0 0 0 100vmax #13171F;
+  clip-path: inset(0 -100vmax);
+}
+[id],
+section[id],
+h2[id] {
+  scroll-margin-top: 135px;
+}
